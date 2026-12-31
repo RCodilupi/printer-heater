@@ -1,0 +1,32 @@
+# KiCad temporary/backup files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# KiCad cache (rigenerati automaticamente)
+fp-info-cache
+replicate_layout.log
+
+# KiCad auto-save
+~*
+*.auto.kicad_pcb
+*.auto.kicad_sch
+
+# Lock files
+.lck
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Project-local settings (opzionale - decommentare se si vuole condividerle)
+# *.kicad_prl
