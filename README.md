@@ -19,7 +19,11 @@ printer-heater/
 │       └── README.md
 ├── sw/                    # Software
 │   └── esphome/           # Configurazioni ESPHome
-└── docs/                  # Documentazione
+├── docs/                  # Documentazione
+│   ├── hardware-history.md
+│   └── decisions.md
+├── AGENTS.md              # Istruzioni per contributi
+└── README.md
 ```
 
 ## Revisioni Hardware
@@ -27,7 +31,7 @@ printer-heater/
 | Versione | Stato | Tag Git | Branch | Note |
 |----------|-------|---------|--------|------|
 | 0.2 | ✅ Prodotta | `hw-0.2` | `master` | Prima revisione prodotta |
-| 0.3 | 🔨 In sviluppo | — | `dev-0.3` | Fix enable ESP32 + safe-state riscaldatore |
+| 0.3 | 🔨 In sviluppo | — | `dev-0.3` | Correzione abilitazione ESP32 + safe-state riscaldatore |
 | 1.0 | 🔜 Pianificata | — | — | Prima release stabile (ex 0.3) |
 
 ## Come usare
@@ -49,9 +53,15 @@ git checkout master       # ultima release stabile
 I file Gerber e BOM per ogni release sono in `production/<versione>/`.
 Non è necessario rigenerarli.
 
+## Documentazione
+
+- **[AGENTS.md](AGENTS.md)** — Istruzioni per contributi e flusso di lavoro
+- **[docs/hardware-history.md](docs/hardware-history.md)** — Storia tecnica delle revisioni
+- **[docs/decisions.md](docs/decisions.md)** — Decisioni progettuali e motivazioni
+
 ## Convenzioni
 
-- **Naming revisioni**: Semantic Versioning (`0.2`, `1.0`, `1.1`, `2.0`)
+- **Denominazione revisioni**: Semantic Versioning (`0.2`, `1.0`, `1.1`, `2.0`)
 - **Tag Git**: `hw-<versione>` (es: `hw-0.2`, `hw-1.0`)
 - **Branch sviluppo**: `dev-<versione>` (es: `dev-0.3`)
 - **File produzione**: `production/<versione>/` (gerber, BOM, note)
