@@ -5,7 +5,7 @@
 	(uuid "613ea18c-9012-47f9-8bee-e1fd7ace098f")
 	(paper "A4")
 	(title_block
-		(rev "0.2")
+		(rev "0.3")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -971,7 +971,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e9e9bcd-1529-4786-83b1-0f86572e0682")
-		(property "Reference" "R19"
+		(property "Reference" "R21"
 			(at 146.05 73.6599 0)
 			(effects
 				(font
@@ -1041,13 +1041,13 @@
 			(uuid "ba08447f-48a8-4e13-a3d5-1c3b83637508")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/982d5994-6661-47bd-ba6f-fe8e2ad72197"
-					(reference "R19")
+					(reference "R21")
 					(unit 1)
 				)
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c1dbbc59-c2c3-4d8b-b235-700fceef47f0"
-					(reference "R22")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -1063,7 +1063,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f195845-cb47-44c7-96c7-056e864bf76a")
-		(property "Reference" "R18"
+		(property "Reference" "R20"
 			(at 134.62 101.5999 0)
 			(effects
 				(font
@@ -1124,13 +1124,13 @@
 			(uuid "a74ea347-9832-4c05-a5af-2dea5142d49c")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/982d5994-6661-47bd-ba6f-fe8e2ad72197"
-					(reference "R18")
+					(reference "R20")
 					(unit 1)
 				)
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c1dbbc59-c2c3-4d8b-b235-700fceef47f0"
-					(reference "R21")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -1226,7 +1226,7 @@
 			(uuid "9a5a5049-6521-4ef2-8913-599fc3a550a7")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/982d5994-6661-47bd-ba6f-fe8e2ad72197"
 					(reference "D5")
 					(unit 1)
@@ -1303,7 +1303,7 @@
 			(uuid "d586485d-6ae6-4291-8e7e-ea6044e7809d")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/982d5994-6661-47bd-ba6f-fe8e2ad72197"
 					(reference "Q4")
 					(unit 1)
@@ -1382,7 +1382,7 @@
 			(uuid "06ab1e4d-1a0d-401a-8657-eb32ddd50285")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/982d5994-6661-47bd-ba6f-fe8e2ad72197"
 					(reference "TP6")
 					(unit 1)
@@ -1404,7 +1404,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b97f04d4-490f-45a3-8f80-bcc82f13bd15")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR047"
 			(at 143.51 118.11 0)
 			(effects
 				(font
@@ -1452,13 +1452,13 @@
 			(uuid "4befadac-84ee-44ef-9db5-e8318588bb56")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/982d5994-6661-47bd-ba6f-fe8e2ad72197"
-					(reference "#PWR046")
+					(reference "#PWR047")
 					(unit 1)
 				)
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c1dbbc59-c2c3-4d8b-b235-700fceef47f0"
-					(reference "#PWR047")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -1474,7 +1474,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d66e588c-7460-4c76-82fd-266b0bc4f97e")
-		(property "Reference" "R17"
+		(property "Reference" "R19"
 			(at 120.65 90.17 90)
 			(effects
 				(font
@@ -1533,13 +1533,13 @@
 			(uuid "955de791-2931-4bc4-89f1-0207a06c74c2")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/982d5994-6661-47bd-ba6f-fe8e2ad72197"
-					(reference "R17")
+					(reference "R19")
 					(unit 1)
 				)
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c1dbbc59-c2c3-4d8b-b235-700fceef47f0"
-					(reference "R20")
+					(reference "R22")
 					(unit 1)
 				)
 			)

@@ -5,7 +5,7 @@
 	(uuid "9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981")
 	(paper "A4")
 	(title_block
-		(rev "0.2")
+		(rev "0.3")
 	)
 	(lib_symbols)
 	(wire

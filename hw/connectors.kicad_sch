@@ -5,7 +5,7 @@
 	(uuid "7610bc6e-6ba6-437d-accc-405b9ec98e38")
 	(paper "A4")
 	(title_block
-		(rev "0.2")
+		(rev "0.3")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x04"
@@ -526,7 +526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ed7d983-b0d6-4daf-8172-5bafc99b2b7d")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR050"
 			(at 45.72 110.49 0)
 			(effects
 				(font
@@ -576,7 +576,7 @@
 		(instances
 			(project ""
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c2d30245-bfff-4693-be8d-5bc5d3cd8fbf"
-					(reference "#PWR049")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -592,7 +592,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "722c4b2f-af73-4087-b8b0-509aff9d2c5b")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR049"
 			(at 45.72 96.52 0)
 			(effects
 				(font
@@ -642,7 +642,7 @@
 		(instances
 			(project ""
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c2d30245-bfff-4693-be8d-5bc5d3cd8fbf"
-					(reference "#PWR048")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -707,7 +707,7 @@
 			(uuid "bcf9a955-6358-4a19-80f4-4d9b4d068fc7")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c2d30245-bfff-4693-be8d-5bc5d3cd8fbf"
 					(reference "H3")
 					(unit 1)
@@ -792,7 +792,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f703007-7c02-4661-9a7a-7ef3eea8d82a")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR051"
 			(at 45.72 124.46 0)
 			(effects
 				(font
@@ -842,7 +842,7 @@
 		(instances
 			(project ""
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c2d30245-bfff-4693-be8d-5bc5d3cd8fbf"
-					(reference "#PWR050")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -907,7 +907,7 @@
 			(uuid "9366b8ba-d7a8-4287-a6d4-3984f6225883")
 		)
 		(instances
-			(project "printer_heater"
+			(project "printer_heater_dev_rev02"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/c2d30245-bfff-4693-be8d-5bc5d3cd8fbf"
 					(reference "H2")
 					(unit 1)

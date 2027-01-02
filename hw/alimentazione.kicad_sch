@@ -5,7 +5,7 @@
 	(uuid "edcd3c0c-87a3-4944-9adc-7ab1f87c21d6")
 	(paper "A4")
 	(title_block
-		(rev "0.2")
+		(rev "0.3")
 	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
@@ -2496,7 +2496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24eb9a1d-04e6-49b8-848f-2047128b14bf")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR011"
 			(at 240.03 39.37 0)
 			(effects
 				(font
@@ -2546,7 +2546,7 @@
 		(instances
 			(project ""
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR012")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -2805,7 +2805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d77c464-6d11-4cb3-be20-e22521720ef8")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR02"
 			(at 87.63 83.82 0)
 			(effects
 				(font
@@ -2856,7 +2856,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR03")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -3018,7 +3018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e2dd2ef-cfd6-4be7-9d64-a8697231680b")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR03"
 			(at 97.79 64.77 0)
 			(effects
 				(font
@@ -3069,7 +3069,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR04")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -3085,7 +3085,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6691ed48-487e-4fdb-8f6e-b6b3031efe6e")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR08"
 			(at 199.39 67.31 0)
 			(effects
 				(font
@@ -3136,7 +3136,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR09")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -3152,7 +3152,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b944885-cdad-437c-ab86-528e25881dff")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR05"
 			(at 121.92 64.77 0)
 			(effects
 				(font
@@ -3203,7 +3203,7 @@
 		(instances
 			(project ""
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR06")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -3219,7 +3219,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "702a485c-fa02-4d88-b064-171cba9326e4")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR04"
 			(at 109.22 64.77 0)
 			(effects
 				(font
@@ -3270,7 +3270,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR05")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -3608,7 +3608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a057799-e82b-4037-9314-8c5f4d0d9023")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR06"
 			(at 138.43 92.71 0)
 			(effects
 				(font
@@ -3659,7 +3659,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR07")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -4069,7 +4069,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a932fbb8-8d43-4dd5-b940-bd74f49b7ec2")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR09"
 			(at 210.82 67.31 0)
 			(effects
 				(font
@@ -4120,7 +4120,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR010")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -4713,7 +4713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7505caa-6679-48be-b1bb-bc6dff02deb0")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 229.87 82.55 0)
 			(effects
 				(font
@@ -4764,7 +4764,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -4780,7 +4780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7d5682a-0b99-4f37-94bb-71f20d3776d5")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR07"
 			(at 184.15 118.11 0)
 			(effects
 				(font
@@ -4831,7 +4831,7 @@
 		(instances
 			(project "riscaldatore-stampante"
 				(path "/9bff8e8a-8d1c-4f80-b6dc-3bd9004c0981/e8b1ff98-68cb-4efd-a5d6-a51d38a0e2f0"
-					(reference "#PWR08")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
